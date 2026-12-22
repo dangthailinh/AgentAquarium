@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+/analysis-output/
+/FishLab/Native/AgentAquarium/
+/FishLab/SlowSwim/
+/FishLab/SchoolAI/
+/Engine/
+/Drawquarium/
+/tools/
+*.exe
+*.dll
+*.sav
+*.utoc
+*.ucas
+*.pak
+/steam_appid.txt
+/Manifest_*.txt

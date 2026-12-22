@@ -1,0 +1,5 @@
+﻿tank,seed,basic,days,alive,born,deaths,depth,mutations,transfers,meals,catches,escapes,raw_food,raw_hunt,raw_escape,online_food,online_hunt,online_escape,replay_food,replay_hunt,replay_escape,Q_food,Q_hunt,Q_escape,actor_updates,tutor_copies,paired,after_pair,predictions,rmse,still,samples,patterns,fish_with_patterns,filtered,reinforced,reversed
+learn-adaptive-hur-e,705,False,190.773432,48,74,68,5,40,74,1388,18,49,18339,1038,384,1098,1038,384,0,53,450,1098,1091,834,1957,641,659,10,765,42.286127260843614,52.60551322225144,14551,61,19,12579,415,528
+learn.basic-adaptive-hur-f,705,True,190.175469,46,80,76,6,43,80,1305,24,54,17030,872,362,17030,872,362,0,0,0,17030,872,362,0,0,0,0,0,,,0,0,0,0,0,0
+learn-adaptive-hur-g,1729,False,190.835494,46,76,72,6,32,76,1287,19,67,17542,1021,476,1156,1021,476,0,52,513,1156,1073,989,1972,481,498,7,764,47.55668825473293,57.297339940448445,13875,67,24,11916,535,637
+learn.basic-adaptive-hur-h,1729,True,190.260728,44,79,77,6,32,79,1147,26,56,16291,1366,429,16291,1366,429,0,0,0,16291,1366,429,0,0,0,0,0,,,0,0,0,0,0,0
